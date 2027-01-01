@@ -4,6 +4,10 @@ on:
     types:
       - closed
 
+permissions:
+  actions: write  # lists and deletes Actions caches [gh actions-cache list]
+  contents: read
+
 jobs:
   cleanup:
     runs-on: ubuntu-latest

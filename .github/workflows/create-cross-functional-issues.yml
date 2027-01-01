@@ -10,6 +10,9 @@ on:
         required: true
         default: '- [x] This change requires public documentation (weaviate-io) to be updated.'
 
+permissions:
+  contents: read
+
 jobs:
   create-cross-functional-issues:
     runs-on: ubuntu-latest
